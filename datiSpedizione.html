@@ -9,9 +9,10 @@
   <p>Indirizzo: <input type="text" id="indirizzo"></p>
   <p>Città: <input type="text" id="citta"></p>
   <p>Nazione: <input type="text" id="nazione"></p>
-  <button onclick="Avanza()">Vai alla spedizione</button>
+ <p><a href="datiFatturazione.html"><button onclick="avanza()">Vai alla fatturazione</button>
+</a></p>
   <script>
-    function Avanza() {
+    function avanza() {
     let datiSped = localStorage.getItem("dati");
       let indirizzo = document.getElementById("indirizzo").value;
       let citta = document.getElementById("citta").value;
@@ -19,7 +20,6 @@
       let array = [indirizzo, citta, nazione];
       let stringa = array.join("|");
       localStorage.setItem("dati", datiSped + "|" + stringa);
-      window.location.href = "datiFatturazione.html";
     }
   </script>
 
