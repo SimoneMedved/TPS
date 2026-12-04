@@ -101,6 +101,130 @@
   <p id="cittaFatt">Città: </p>
   <p id="nazioneFatt">Nazione: </p>
   <p id="codiceFiscaleFatt">Codice Fiscale: </p>
+  
+  <a href="dati.html">
+    <button>Torna ai dati</button>
+  </a>
+
+  <script>
+    let stringaFinale = localStorage.getItem("dati");
+    let dati = stringaFinale.split("|");
+    document.getElementById("nome").innerText += " " + dati[0];
+    document.getElementById("cognome").innerText += " " + dati[1];
+    document.getElementById("eta").innerText += " " + dati[2];
+    document.getElementById("sesso").innerText += " " + dati[3];
+    document.getElementById("indirizzoSped").innerText += " " + dati[4];
+    document.getElementById("cittaSped").innerText += " " + dati[5];
+    document.getElementById("nazioneSped").innerText += " " + dati[6];
+    document.getElementById("indirizzoFatt").innerText += " " + dati[7];
+    document.getElementById("cittaFatt").innerText += " " + dati[8];
+    document.getElementById("nazioneFatt").innerText += " " + dati[9];
+    document.getElementById("codiceFiscaleFatt").innerText += " " + dati[10];
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    /* Sfondo esterno dell'intera schermata */
+    html {
+      background-color: #d8dccb;
+      padding: 40px 15px;
+    }
+
+    /* Riquadro centrale */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f5ed;
+      color: #3a3d32;
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 25px 30px;
+      border: 1px solid #c3c8b2;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(60, 65, 45, 0.15);
+    }
+
+    h1 {
+      color: #5b6342;
+      font-size: 24px;
+      border-bottom: 2px solid #dfe2d2;
+      padding-bottom: 10px;
+      margin-top: 0;
+    }
+
+    h3 {
+      color: #5b6342;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      border-left: 4px solid #8a9468;
+      padding-left: 8px;
+    }
+
+    p {
+      margin: 12px 0;
+      font-weight: bold;
+    }
+
+    input {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      background-color: #e8ebe0;
+      color: #2f3228;
+      border: 1px solid #c3c8b2;
+      border-radius: 6px;
+      box-sizing: border-box;
+      font-size: 15px;
+    }
+
+    input:focus {
+      border-color: #747d56;
+      outline: none;
+      background-color: #e1e5d6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      background-color: #8a9468;
+      color: #f4f5ed;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #747d56;
+    }
+  </style>
+  <title>Riepilogo</title>
+</head>
+<body>
+  <h1>Riepilogo</h1>
+  <h3>Dati Personali</h3>
+  <p id="nome">Nome: </p>
+  <p id="cognome">Cognome: </p>
+  <p id="eta">Età: </p>
+  <p id="sesso">Sesso: </p>
+  <h3>Dati di Spedizione</h3>
+  <p id="indirizzoSped">Indirizzo: </p>
+  <p id="cittaSped">Città: </p>
+  <p id="nazioneSped">Nazione: </p>
+  <h3>Dati di Fatturazione</h3>
+  <p id="indirizzoFatt">Indirizzo: </p>
+  <p id="cittaFatt">Città: </p>
+  <p id="nazioneFatt">Nazione: </p>
+  <p id="codiceFiscaleFatt">Codice Fiscale: </p>
   <p> <a href="dati.html">Torna ai dati</a> </p>
   <script>
     let stringaFinale = localStorage.getItem("dati");
