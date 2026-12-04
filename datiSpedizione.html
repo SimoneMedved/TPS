@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Dati di Spedizione</title>
+</head>
+<body>
+  <h1>2. Dati di Spedizione</h1>
+  <p>Indirizzo: <input type="text" id="indirizzo"></p>
+  <p>Città: <input type="text" id="citta"></p>
+  <p>Nazione: <input type="text" id="nazione"></p>
+  <button onclick="Avanza()">Vai alla spedizione</button>
+  <script>
+    function Avanza() {
+    let datiSped = localStorage.getItem("dati");
+      let indirizzo = document.getElementById("indirizzo").value;
+      let citta = document.getElementById("citta").value;
+      let nazione = document.getElementById("nazione").value;
+      let array = [indirizzo, citta, nazione];
+      let stringa = array.join("|");
+      localStorage.setItem("dati", datiSped + "|" + stringa);
+      window.location.href = "datiFatturazione.html";
+    }
+  </script>
+
+</body>
+</html>
