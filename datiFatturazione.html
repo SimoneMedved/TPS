@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Dati Fatturazione</title>
+</head>
+<body>
+  <h1>3. Dati Fatturazione</h1>
+  <p>Indirizzo: <input type="text" id="indirizzo"></p>
+  <p>Città: <input type="text" id="citta"></p>
+  <p>Nazione: <input type="text" id="nazione"></p>
+  <p>Codice Fiscale: <input type="text" id="codiceFiscale"></p>
+  <button onclick="Avanza()">Vai alla spedizione</button>
+  <script>
+    function Avanza() {
+    let datiFatt = localStorage.getItem("dati");
+      let indirizzo = document.getElementById("indirizzo").value;
+      let citta = document.getElementById("citta").value;
+      let nazione = document.getElementById("nazione").value;
+      let codiceFiscale = document.getElementById("codiceFiscale").value;
+      let array = [indirizzo, citta, nazione, codiceFiscale];
+      let stringa = array.join("|");
+      localStorage.setItem("dati", datiFatt + "|" + stringa);
+      window.location.href = "riepilogo.html";
+    }
+  </script>
+
+</body>
+</html>
