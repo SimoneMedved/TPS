@@ -10,9 +10,10 @@
   <p>Città: <input type="text" id="citta"></p>
   <p>Nazione: <input type="text" id="nazione"></p>
   <p>Codice Fiscale: <input type="text" id="codiceFiscale"></p>
-  <button onclick="Avanza()">Vai alla spedizione</button>
+  <p><a href="riepilogo.html"> <button onclick="avanza()">Vai al riepilogo</button>
+</a></p>
   <script>
-    function Avanza() {
+    function avanza() {
     let datiFatt = localStorage.getItem("dati");
       let indirizzo = document.getElementById("indirizzo").value;
       let citta = document.getElementById("citta").value;
@@ -21,7 +22,6 @@
       let array = [indirizzo, citta, nazione, codiceFiscale];
       let stringa = array.join("|");
       localStorage.setItem("dati", datiFatt + "|" + stringa);
-      window.location.href = "riepilogo.html";
     }
   </script>
 
