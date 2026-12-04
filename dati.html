@@ -10,9 +10,10 @@
   <p>Cognome: <input type="text" id="cognome"></p>
   <p>Età: <input type="number" id="eta"></p>
   <p>Sesso: <input type="text" id="sesso"></p>
-  <button onclick="Avanza()">Vai alla spedizione</button>
+  <p><a href="datiSpedizione.html"> <button onclick="avanza()">Vai alla spedizione</button></p>
+</a>
   <script>
-    function Avanza() {
+    function avanza() {
       let nome = document.getElementById("nome").value;
       let cognome = document.getElementById("cognome").value;
       let eta = document.getElementById("eta").value;
@@ -20,7 +21,6 @@
       let array = [nome, cognome, eta, sesso];
       let stringa = array.join("|");
       localStorage.setItem("dati", stringa);
-      window.location.href = "datiSpedizione.html";
     }
   </script>
 
