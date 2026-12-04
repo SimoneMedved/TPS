@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Riepilogo</title>
+</head>
+<body>
+  <h1>Riepilogo</h1>
+  <h3>Dati Personali</h3>
+  <p id="nome">Nome: </p>
+  <p id="cognome">Cognome: </p>
+  <p id="eta">Età: </p>
+  <p id="sesso">Sesso: </p>
+  <h3>Dati di Spedizione</h3>
+  <p id="indirizzoSped">Indirizzo: </p>
+  <p id="cittaSped">Città: </p>
+  <p id="nazioneSped">Nazione: </p>
+  <h3>Dati di Fatturazione</h3>
+  <p id="indirizzoFatt">Indirizzo: </p>
+  <p id="cittaFatt">Città: </p>
+  <p id="nazioneFatt">Nazione: </p>
+  <p id="codiceFiscaleFatt">Codice Fiscale: </p>
+  <p> <a href="dati.html">Torna ai dati</a> </p>
+  <script>
+    let stringaFinale = localStorage.getItem("dati");
+    let dati = stringaFinale.split("|");
+    document.getElementById("nome").innerText += " " + dati[0];
+    document.getElementById("cognome").innerText += " " + dati[1];
+    document.getElementById("eta").innerText += " " + dati[2];
+    document.getElementById("sesso").innerText += " " + dati[3];
+    document.getElementById("indirizzoSped").innerText += " " + dati[4];
+    document.getElementById("cittaSped").innerText += " " + dati[5];
+    document.getElementById("nazioneSped").innerText += " " + dati[6];
+    document.getElementById("indirizzoFatt").innerText += " " + dati[7];
+    document.getElementById("cittaFatt").innerText += " " + dati[8];
+    document.getElementById("nazioneFatt").innerText += " " + dati[9];
+    document.getElementById("codiceFiscaleFatt").innerText += " " + dati[10];
+  </script>
+</body>
+</html>
